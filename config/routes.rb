@@ -14,11 +14,11 @@ Rails.application.routes.draw do
   get 'home', to: 'pages#home', as: :home
   get 'scanner', to: 'pages#scanner', as: :scanner
   get 'confirmation', to: 'pages#confirmation', as: :confirmation
-  get 'pin', to: 'pages#pin', to: :pin
-  get 'summary', to: 'pages#summary', to: :summary
-  get 't1', to: 'pages#t1', to: :t1
-  get 't2', to: 'pages#t2', to: :t2
-  get 't3', to: 'pages#t3', to: :t3
+  get 'pin', to: 'pages#pin', as: :pin
+  get 'summary', to: 'pages#summary', as: :summary
+  get 't1', to: 'pages#t1', as: :t1
+  get 't2', to: 'pages#t2', as: :t2
+  get 't3', to: 'pages#t3', as: :t3
   # For details on the DSL available within this file, see http://guides.rubyonrails.org/routing.html
 end
 
